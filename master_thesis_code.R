@@ -2,7 +2,27 @@
 # MASTER THESIS — AMAZON REVIEWS HELPFULNESS ANALYSIS
 # Karolina Wiśniewska — Rotterdam School of Management
 # ============================================================
-
+# ── DATA SOURCE ──────────────────────────────────────────────
+# This analysis uses the "Amazon Reviews 2023" dataset collected by McAuley et al. (2024).
+# The dataset is publicly available and can be downloaded from:
+# https://amazon-reviews-2023.github.io/
+#
+# The following product category files are required:
+# - Electronics.jsonl.gz
+# - Appliances.jsonl.gz
+# - Industrial_and_Scientific.jsonl.gz
+# - Tools_and_Home_Improvement.jsonl.gz
+# - Patio_Lawn_and_Garden.jsonl.gz
+# - Amazon_Fashion.jsonl.gz
+# - Grocery_and_Gourmet_Food.jsonl.gz
+# - Musical_Instruments.jsonl.gz
+# - Beauty_and_Personal_Care.jsonl.gz
+# - Books.jsonl.gz
+#
+# After downloading, place all files in the working directory:
+# ~/Desktop/Master Theses/Data Analysis/Data/
+# or update the setwd() path accordingly.
+# ============================================================
 # ── Libraries ────────────────────────────────────────────────
 library(duckdb)
 library(dplyr)
